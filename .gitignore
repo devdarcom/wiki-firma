@@ -1,0 +1,7 @@
+# Wiedza konkretnej firmy - generowana z vault-template/, nigdy nie część silnika frameworku
+/vault/
+/CLAUDE.local.md
+
+# Lokalna konfiguracja Claude Code (uprawnienia specyficzne dla sesji/maszyny)
+.claude/settings.local.json
+.claude/settings.json
